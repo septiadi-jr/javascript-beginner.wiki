@@ -1,0 +1,1 @@
+Copyright &copy; Septiadi JR. All right reserved.
