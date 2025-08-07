@@ -1,4 +1,4 @@
-## Basic integrate JavaScript in HTML
+# Basic integrate JavaScript in HTML
 
 a. File HTML
 
